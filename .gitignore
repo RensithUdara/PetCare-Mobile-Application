@@ -48,4 +48,7 @@ app.*.map.json
 /public/app/
 /web/dist/
 node_modules
-config.bat
+.env
+.env.*
+.env.local
+.env.production
